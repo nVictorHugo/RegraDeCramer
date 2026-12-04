@@ -35,4 +35,4 @@ Não precisa de instalação. Abra `regra-de-cramer/index.html` no navegador.
 
 ---
 
-<sub>🇺🇸 A small web calculator (HTML, CSS, JavaScript) that solves 3x3 linear systems using Cramer's rule and Sarrus' rule for determinants.</sub>
+<sub>**English:** A small web calculator (HTML, CSS, JavaScript) that solves 3x3 linear systems using Cramer's rule and Sarrus' rule for determinants.</sub>
